@@ -6,6 +6,8 @@
 
 ![TypeNo hero image](assets/hero.webp)
 
+[![Fork contact on X · @Womanhood1877](https://img.shields.io/badge/Fork%20contact-%40Womanhood1877-18181B?style=flat-square&logo=x&logoColor=white&labelColor=27272A)](https://x.com/Womanhood1877)
+
 A minimal macOS voice input app. TypeNo captures your voice, transcribes it locally, and pastes the result into whatever app you were using — all in under a second.
 
 Official website: [https://typeno.com](https://typeno.com)
